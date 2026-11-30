@@ -8,4 +8,4 @@ thanks:[@sheep-realms/ManCraft-Launcher](GitHub.com/sheep-realms/ManCraft-Launch
 
 > [!IMPORTANT]
 > This site is NOT recommended to use as yours, it is only my git repo
-> There's a new one: https://github.com/yjl214/baiyangw.site_2
+> There's a new one: [yjl214/baiyangw.site_2 in GitHub](https://github.com/yjl214/baiyangw.site_2)
